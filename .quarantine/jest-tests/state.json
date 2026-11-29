@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T15:03:22Z",
+  "updated_at": "2026-11-29T15:04:42Z",
   "tests": {
     "PaymentService::AuthService should refresh session::AuthService should refresh session": {
       "test_id": "PaymentService::AuthService should refresh session::AuthService should refresh session",
@@ -45,8 +45,8 @@
       "name": "PaymentService should handle charge timeout",
       "suite": "",
       "first_flaky_at": "2026-04-14T23:16:49Z",
-      "last_failure_at": "2026-11-28T15:03:22Z",
-      "flaky_count": 114,
+      "last_failure_at": "2026-11-29T15:04:42Z",
+      "flaky_count": 115,
       "quarantined_at": "2026-04-14T23:16:49Z",
       "quarantined_by": "auto"
     },
@@ -57,8 +57,8 @@
       "name": "PaymentService should process refund",
       "suite": "",
       "first_flaky_at": "2026-04-15T21:46:52Z",
-      "last_failure_at": "2026-11-24T16:58:38Z",
-      "flaky_count": 94,
+      "last_failure_at": "2026-11-29T15:04:42Z",
+      "flaky_count": 95,
       "quarantined_at": "2026-04-15T21:46:52Z",
       "quarantined_by": "auto"
     },
