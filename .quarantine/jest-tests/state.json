@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T06:15:56Z",
+  "updated_at": "2026-12-04T14:19:51Z",
   "tests": {
     "PaymentService::AuthService should refresh session::AuthService should refresh session": {
       "test_id": "PaymentService::AuthService should refresh session::AuthService should refresh session",
@@ -9,8 +9,8 @@
       "name": "AuthService should refresh session",
       "suite": "",
       "first_flaky_at": "2026-04-15T06:41:33Z",
-      "last_failure_at": "2026-11-30T18:23:31Z",
-      "flaky_count": 97,
+      "last_failure_at": "2026-12-04T14:19:51Z",
+      "flaky_count": 98,
       "quarantined_at": "2026-04-15T06:41:33Z",
       "quarantined_by": "auto"
     },
@@ -69,8 +69,8 @@
       "name": "PaymentService should validate currency",
       "suite": "",
       "first_flaky_at": "2026-04-17T06:42:14Z",
-      "last_failure_at": "2026-11-28T15:03:22Z",
-      "flaky_count": 80,
+      "last_failure_at": "2026-12-04T14:19:51Z",
+      "flaky_count": 81,
       "quarantined_at": "2026-04-17T06:42:14Z",
       "quarantined_by": "auto"
     }
