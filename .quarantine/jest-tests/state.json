@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T13:15:59Z",
+  "updated_at": "2026-12-25T13:04:27Z",
   "tests": {
     "PaymentService::AuthService should refresh session::AuthService should refresh session": {
       "test_id": "PaymentService::AuthService should refresh session::AuthService should refresh session",
@@ -9,8 +9,8 @@
       "name": "AuthService should refresh session",
       "suite": "",
       "first_flaky_at": "2026-04-15T06:41:33Z",
-      "last_failure_at": "2026-12-21T14:16:14Z",
-      "flaky_count": 105,
+      "last_failure_at": "2026-12-25T13:04:27Z",
+      "flaky_count": 106,
       "quarantined_at": "2026-04-15T06:41:33Z",
       "quarantined_by": "auto"
     },
@@ -21,8 +21,8 @@
       "name": "AuthService should validate expired token",
       "suite": "",
       "first_flaky_at": "2026-04-15T22:16:24Z",
-      "last_failure_at": "2026-12-22T13:30:22Z",
-      "flaky_count": 103,
+      "last_failure_at": "2026-12-25T13:04:27Z",
+      "flaky_count": 104,
       "quarantined_at": "2026-04-15T22:16:24Z",
       "quarantined_by": "auto"
     },
@@ -45,8 +45,8 @@
       "name": "PaymentService should handle charge timeout",
       "suite": "",
       "first_flaky_at": "2026-04-14T23:16:49Z",
-      "last_failure_at": "2026-12-24T13:15:59Z",
-      "flaky_count": 123,
+      "last_failure_at": "2026-12-25T13:04:27Z",
+      "flaky_count": 124,
       "quarantined_at": "2026-04-14T23:16:49Z",
       "quarantined_by": "auto"
     },
